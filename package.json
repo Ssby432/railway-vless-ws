@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Minimal VLESS over WebSocket service with a subscription endpoint","engines":{"node":">=18"},"main":"server.js","name":"railway-vless-ws","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
